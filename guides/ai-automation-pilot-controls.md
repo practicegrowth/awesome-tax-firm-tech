@@ -50,6 +50,19 @@ The questions below help a firm document its own evaluation. They do not prove t
 | Vendor and change management | Where are the current terms, product documentation, support path, and material-change notices recorded? |
 | Exit and continuity | How can the firm pause the workflow, preserve needed records, and recover when the tool is unavailable or replaced? |
 
+## Additional evidence for tax-practice use
+
+When an AI workflow supports federal tax practice, document the specific professional-review and data-handling decisions before any client information is introduced. The IRS Office of Professional Responsibility's June 2026 [introductory guidelines for responsible AI use in federal tax practice](https://www.irs.gov/pub/opr-taxpros/issue-number-2026-19-introductory-guidelines-for-responsible-ai-use-in-federal-tax-practice.pdf) discuss diligence, confidentiality, independent verification, and supervision. Determine how applicable requirements and the guidance relate to the firm's particular role and workflow with appropriate professional advice.
+
+| Evidence question | Record before adoption |
+| --- | --- |
+| What information reaches each AI provider or connected service? | Approved data types, data flow, provider terms, access, retention, deletion, and whether information may be reused; obtain current provider evidence. |
+| What must a qualified reviewer verify? | Reviewer and review point, source documents, calculations, legal authorities and citations to check independently, and how corrections are recorded. |
+| How is a questionable output handled? | Escalation owner, pause condition, correction and client-communication process, and record of the disposition. |
+| What changes require reassessment? | Provider terms, model or integration changes, input scope, users, workflow purpose, or a material failure. |
+
+These prompts support a firm-specific evaluation; completing the table does not establish compliance, authorization to disclose taxpayer information, or suitability of a provider.
+
 ## Approve, extend, or stop deliberately
 
 At the pilot's end, record one decision: **adopt for the defined use case**, **extend with a specific control or test**, or **stop**. Record the evidence, unresolved risks, named owner, next review date, and conditions that would trigger reassessment. Do not convert a limited pilot into broader use without repeating the scope and evidence review.
@@ -58,3 +71,4 @@ At the pilot's end, record one decision: **adopt for the defined use case**, **e
 
 - NIST describes its [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) as voluntary guidance for incorporating trustworthiness considerations into AI design, development, use, and evaluation. Its [Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) discusses risk-management actions across governance, mapping, measurement, and management.
 - The IRS points tax professionals to [Publication 4557, Safeguarding Taxpayer Data](https://www.irs.gov/pub/irs-pdf/p4557.pdf) and related resources for protecting taxpayer information. This worksheet does not replace those materials or establish compliance.
+- The IRS Office of Professional Responsibility's [introductory AI guidelines](https://www.irs.gov/pub/opr-taxpros/issue-number-2026-19-introductory-guidelines-for-responsible-ai-use-in-federal-tax-practice.pdf) address responsible AI use in federal tax practice. The [2026 IRS Advisory Council report](https://www.irs.gov/pub/irs-pdf/p5316.pdf) discusses remaining questions and recommendations; those recommendations are not themselves binding rules.
