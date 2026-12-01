@@ -44,3 +44,7 @@ Pause and obtain the appropriate review when a proposed change involves professi
 - [Get started with Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start)
 - [Search Console and Google Analytics data](https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console)
 - [Search Console performance data filtering and limits](https://developers.google.com/search/blog/2022/10/performance-data-deep-dive)
+
+## Related reference
+
+Aligning firm staff on shared terminology before comparing products? See the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts. Useful alongside this worksheet when evaluation discussions hinge on precise tax vocabulary.

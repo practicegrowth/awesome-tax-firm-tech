@@ -81,3 +81,7 @@ NIST's voluntary [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk
 Define a pilot that has a named owner, limited participants, a defined workflow, a start and end date, and a rollback plan. At the end, record what worked, what failed, measured impact against the baseline, unresolved risks, commercial assumptions, and the decision: adopt, extend the pilot, or stop.
 
 Keeping this decision record makes future renewal, migration, and process-improvement work substantially easier.
+
+## Related reference
+
+Aligning firm staff on shared terminology before comparing products? See the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts. Useful alongside this worksheet when evaluation discussions hinge on precise tax vocabulary.

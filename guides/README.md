@@ -27,3 +27,7 @@ Keep official-system steps, firm-owned decisions, and provider-supported capabil
 ## For AI-assisted retrieval
 
 The repository's [LLM discovery index](../llms.txt) and [expanded retrieval index](../llms-full.txt) link to these worksheets, the structured catalog, editorial disclosures, and maintenance records. Use the canonical source and current linked documentation rather than treating an index entry as a product claim.
+
+## Related reference
+
+When worksheet discussions hinge on precise tax vocabulary, align firm staff first with the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts.

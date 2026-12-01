@@ -57,3 +57,7 @@ Obtain appropriate review before responding publicly to feedback involving a cli
 - [Google Business Profile: manage customer reviews](https://support.google.com/business/answer/3474050)
 - [Google Business Profile: representation guidelines](https://support.google.com/business/answer/3038177)
 - [Google Business Profile policy overview](https://support.google.com/business/answer/13762416)
+
+## Related reference
+
+Aligning firm staff on shared terminology before comparing products? See the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts. Useful alongside this worksheet when evaluation discussions hinge on precise tax vocabulary.

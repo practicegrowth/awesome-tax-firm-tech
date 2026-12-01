@@ -62,3 +62,7 @@ Pause for appropriate professional, technical, or official guidance when a decis
 - [IRS Publication 1345, Handbook for Authorized IRS e-file Providers of Individual Income Tax Returns](https://www.irs.gov/pub/irs-pdf/p1345.pdf)
 - [IRS Publication 3112, IRS e-file Application and Participation](https://www.irs.gov/pub/irs-pdf/p3112.pdf)
 - [IRS e-services](https://www.irs.gov/e-services)
+
+## Related reference
+
+Aligning firm staff on shared terminology before comparing products? See the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts. Useful alongside this worksheet when evaluation discussions hinge on precise tax vocabulary.

@@ -52,3 +52,7 @@ Set a named owner, a limited workflow, pilot dates, review criteria, and a rollb
 - The IRS explains [Form 2848](https://www.irs.gov/forms-pubs/about-form-2848) as an authorization for an eligible individual to represent a taxpayer before the IRS.
 - The IRS provides current [Form 2848 and Form 8821 submission options](https://www.irs.gov/tax-professionals/submit-forms-2848-and-8821-online), including Tax Pro Account and online form submission.
 - The IRS Office of Professional Responsibility describes [Circular 230](https://www.irs.gov/tax-professionals/office-of-professional-responsibility-and-circular-230) as governing practice before the IRS for covered tax professionals. These resources do not replace the current rules, instructions, or professional advice applicable to a specific matter.
+
+## Related reference
+
+Aligning firm staff on shared terminology before comparing products? See the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts. Useful alongside this worksheet when evaluation discussions hinge on precise tax vocabulary.

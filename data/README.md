@@ -1,5 +1,7 @@
 # Data catalog
 
+> **Related PracticeGrowth reference:** the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — open-source glossary of tax terms and concept comparisons for aligning terminology before technology evaluations.
+
 [`tools.json`](tools.json) is the machine-readable companion to the repository README. It is intended for research workflows, integrations, and AI-assisted retrieval that need a stable list of the curated categories and official vendor URLs.
 
 ## Scope and interpretation

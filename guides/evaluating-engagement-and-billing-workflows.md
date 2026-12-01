@@ -56,3 +56,7 @@ Engagement and billing workflows may handle taxpayer or other sensitive client i
 ## Primary-source reference
 
 - [IRS Publication 4557, Safeguarding Taxpayer Data](https://www.irs.gov/pub/irs-pdf/p4557.pdf) discusses access limits, multifactor authentication, activity records, phishing, and data-loss response for tax professionals. It is a starting point for a firm-specific security program, not a product certification or a substitute for professional advice.
+
+## Related reference
+
+Aligning firm staff on shared terminology before comparing products? See the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts. Useful alongside this worksheet when evaluation discussions hinge on precise tax vocabulary.

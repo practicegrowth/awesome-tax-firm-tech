@@ -66,3 +66,7 @@ At the end of the review, record one outcome: **adopt for the defined workflow**
 - [IRS Publication 4557, Safeguarding Taxpayer Data](https://www.irs.gov/pub/irs-pdf/p4557.pdf) discusses safeguards for tax professionals, including multifactor authentication, access limits, encryption, activity records, and incident response resources.
 - [IRS Publication 5708, Creating a Written Information Security Plan for Your Tax & Accounting Practice](https://www.irs.gov/pub/irs-pdf/p5708.pdf) provides a sample WISP for tax and accounting practices and states that it is not exhaustive or a substitute for a firm-specific plan.
 - [FTC Safeguards Rule: What Your Business Needs to Know](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know) explains the FTC's information-security-program guidance for covered financial institutions, including tax preparation firms.
+
+## Related reference
+
+Aligning firm staff on shared terminology before comparing products? See the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts. Useful alongside this worksheet when evaluation discussions hinge on precise tax vocabulary.

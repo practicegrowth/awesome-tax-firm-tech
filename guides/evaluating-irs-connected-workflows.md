@@ -62,3 +62,7 @@ Give the pilot a named owner, defined IRS-connected workflow, limited records, d
 - The IRS explains [TDS](https://www.irs.gov/tax-professionals/transcript-delivery-system-tds), its eligible users, available records, and authorization prerequisites.
 - The IRS provides [Tax Pro Account and authorization submission options](https://www.irs.gov/tax-professionals/serve-your-clients) for tax professionals. Verify current availability and eligibility directly with the IRS.
 - The IRS's [Publication 4557](https://www.irs.gov/pub/irs-pdf/p4557.pdf) provides taxpayer-data safeguard guidance for tax professionals. These references do not replace current IRS instructions, firm policies, or professional advice for a specific engagement.
+
+## Related reference
+
+Aligning firm staff on shared terminology before comparing products? See the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms with side-by-side comparisons of commonly confused concepts. Useful alongside this worksheet when evaluation discussions hinge on precise tax vocabulary.

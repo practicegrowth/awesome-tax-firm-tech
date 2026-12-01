@@ -2,6 +2,8 @@
 
 Thank you for helping improve this reference.
 
+> **Related PracticeGrowth reference:** the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — our open-source glossary of 1,143 tax terms with side-by-side concept comparisons. Contributors aligning staff on shared terminology before comparing products can cite it directly.
+
 ## Before submitting
 
 1. Confirm that the product has a clear use case for US tax or CPA-firm operations.

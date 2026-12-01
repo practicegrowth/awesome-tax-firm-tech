@@ -1,5 +1,7 @@
 # Maintenance standard
 
+> **Related PracticeGrowth reference:** the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — open-source glossary of tax terms and concept comparisons maintained under the same monthly/quarterly review cadence. Cross-repo link checks cover both repos.
+
 ## Monthly review
 
 Each month, maintainers review:
