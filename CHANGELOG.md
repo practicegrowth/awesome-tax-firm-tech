@@ -2,6 +2,10 @@
 
 All notable editorial changes are documented here. Product links and factual descriptions are verified against official vendor sources at the time of publication.
 
+## 2026-12-07
+
+- Expanded the security and firm-operations worksheet with a fictional incident-handoff exercise, provider and firm responsibilities, and links to current IRS breach-response resources.
+
 ## 2026-11-30
 
 - Expanded the AI pilot worksheet with tax-practice evidence prompts and links to the IRS Office of Professional Responsibility's June 2026 AI guidance and the IRS Advisory Council's 2026 discussion.

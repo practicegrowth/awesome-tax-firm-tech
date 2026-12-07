@@ -57,6 +57,19 @@ Use a limited, firm-approved pilot that includes normal use and a failure or off
 | Suspected incident | Confirm the firm's escalation contact, provider contact path, preserved evidence, and next decision maker. |
 | Provider transition | Test whether the firm can identify and retrieve the records and settings needed for an orderly exit. |
 
+### Exercise an incident handoff
+
+Use a fictional scenario: a staff member reports an unexpected login alert and a provider account may expose client files. Do not introduce actual credentials or taxpayer information into the exercise. Record the owner, time, systems affected in the scenario, decisions made, and unresolved gaps.
+
+| Handoff | Test and record |
+| --- | --- |
+| Staff to firm lead | Can the employee locate the firm's current reporting channel and recognize who can pause access or coordinate the response? |
+| Firm to provider | Can the firm locate the provider's incident contact, preserve relevant activity records, and identify what assistance and notification terms apply? |
+| Firm to advisers and authorities | Can the responsible person locate current reporting guidance and identify which external notifications need assessment, without assuming a vendor will make them? |
+| Recovery and follow-up | Can the firm identify who decides when to restore access, how to verify recovery, and where to record corrective actions and retest dates? |
+
+For tax professionals, the IRS says to contact an IRS stakeholder liaison immediately when a data breach is discovered and provides a current [data-breach response page](https://www.irs.gov/tax-professionals/data-breach-and-tax-professionals) and [liaison contacts](https://www.irs.gov/businesses/small-businesses-self-employed/stakeholder-liaison-contacts). Its guidance also identifies other reporting and client-notification considerations. Use current official guidance and appropriate advisers for the facts and obligations involved; this exercise does not determine what must be reported, to whom, or by when.
+
 ## 5. Make a documented decision
 
 At the end of the review, record one outcome: **adopt for the defined workflow**, **extend the pilot with named controls**, or **stop**. Include unresolved assumptions, commercial terms to confirm, required firm actions, and the next review date. Revisit the decision when the workflow, provider terms, firm systems, or relevant threats change.
@@ -66,6 +79,7 @@ At the end of the review, record one outcome: **adopt for the defined workflow**
 - [IRS Publication 4557, Safeguarding Taxpayer Data](https://www.irs.gov/pub/irs-pdf/p4557.pdf) discusses safeguards for tax professionals, including multifactor authentication, access limits, encryption, activity records, and incident response resources.
 - [IRS Publication 5708, Creating a Written Information Security Plan for Your Tax & Accounting Practice](https://www.irs.gov/pub/irs-pdf/p5708.pdf) provides a sample WISP for tax and accounting practices and states that it is not exhaustive or a substitute for a firm-specific plan.
 - [FTC Safeguards Rule: What Your Business Needs to Know](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know) explains the FTC's information-security-program guidance for covered financial institutions, including tax preparation firms.
+- [IRS data breach and tax professionals](https://www.irs.gov/tax-professionals/data-breach-and-tax-professionals) provides IRS contact and response information for tax professionals experiencing a breach.
 
 ## Related reference
 
