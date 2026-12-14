@@ -29,6 +29,24 @@ Use approved representative scenarios rather than relying only on a product demo
 
 ## 3. Ask vendors for exact evidence
 
+### Practical test: overlapping bank transaction files
+
+Manual bank-file handoffs can overlap each other or an existing bank feed. Intuit identifies overlapping imports and adding a downloaded transaction instead of matching it as possible causes of duplicates in QuickBooks Online; its [duplicate-transaction guidance](https://quickbooks.intuit.com/learn-support/en-us/help-article/duplicate-transactions/fix-duplicate-transactions-quickbooks-online-bank-feeds/L1fjxl88f_US_en_US) and [manual-upload instructions](https://quickbooks.intuit.com/learn-support/en-us/help-article/import-transactions/manually-upload-transactions-quickbooks-online/L0rE9OXBz_US_en_US) describe product-specific review steps. Other systems may behave differently.
+
+Use fictional data to test the proposed workflow before processing a client's files:
+
+| Scenario | What to check and record |
+| --- | --- |
+| Two exports from the same account include the same stable transaction ID | Whether the tool identifies both source rows and how the reviewer decides what to do. |
+| Two legitimate transactions have the same date and amount but different IDs | Whether the tool distinguishes them; a date-and-amount match alone is not proof of duplication. |
+| An ID is missing, changed, repeated within one file, or reused across accounts | Whether the tool reports the limitation and sends the case for review rather than assuming a match or a clean result. |
+| A file overlaps a live feed or already-posted ledger entry | Whether the workflow actually checks the destination; comparing two CSV files alone cannot establish what is already in the books. |
+| An upload is interrupted or a reviewer corrects an exception | Whether staff can identify the file version, decisions, result, and next owner without blindly repeating the import. |
+
+Keep original exports unchanged and use firm-approved storage and tools. Before using real client data, verify where files are processed, retained, or transmitted and who can access them. Record the account, covered dates, source files, matching method, exceptions, reviewer, and outcome without placing unnecessary transaction details in shared notes. A no-match result is not reconciliation, proof of completeness, or proof of a successful import; compare results with the destination and the relevant bank records under the firm's process.
+
+### Evidence to request
+
 For each product or integration, retain the date and URL for the exact product tier and workflow under review. Ask for current documentation covering source capture, imports and exports, roles and permissions, review or approval controls, audit or activity records where applicable, client access, error handling, support escalation, retention or deletion, and contract terms.
 
 Do not infer that a platform reconciles a particular account, supports a particular accounting treatment, provides an assurance control, meets a security requirement, or integrates with another product based on a demonstration or a marketing page.
