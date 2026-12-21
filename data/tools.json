@@ -32,6 +32,7 @@
     {"name": "SafeSend", "category": "document-collection-esignature", "url": "https://safesend.com/"},
     {"name": "SmartVault", "category": "document-collection-esignature", "url": "https://www.smartvault.com/accountants/"},
     {"name": "BILL", "category": "accounting-bookkeeping-advisory", "url": "https://www.bill.com/for-accountants"},
+    {"name": "csv-to-qbo-cli", "category": "accounting-bookkeeping-advisory", "url": "https://github.com/hanzili/csv-to-qbo-cli"},
     {"name": "Dext", "category": "accounting-bookkeeping-advisory", "url": "https://dext.com/us"},
     {"name": "Intuit Accountant Suite", "category": "accounting-bookkeeping-advisory", "url": "https://quickbooks.intuit.com/accountants/intuit-accountant-suite/"},
     {"name": "Xero Partner Program", "category": "accounting-bookkeeping-advisory", "url": "https://www.xero.com/us/partner-programme/"},
