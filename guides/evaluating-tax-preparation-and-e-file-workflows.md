@@ -35,6 +35,22 @@ Use approved test scenarios that reflect actual firm work. Include a representat
 | Corrections and amendments | Is there a documented path for ownership, review, taxpayer communication, and retained evidence? |
 | Client delivery and retention | Can the client receive the approved materials through the intended channel, and can the firm retrieve its records under its policy? |
 
+### Practical test: transmission is not acceptance
+
+In the IRS Modernized e-File process, a transmission-received notification and an accepted or rejected return acknowledgment are separate events. A rejection identifies errors for follow-up; an alert does not itself cause rejection. See [IRS electronic communications for MeF](https://www.irs.gov/e-file-providers/electronic-communication-between-irs-and-transmitters-during-the-mef-e-file-process) and the acknowledgment section of [Publication 1345](https://www.irs.gov/pub/irs-pdf/p1345.pdf) for individual returns.
+
+With fictional cases, ask the provider to demonstrate how the team can distinguish these states and record the next owner:
+
+| Scenario | Check during the pilot |
+| --- | --- |
+| Transmission received, acknowledgment not yet available | Is the return still visible in a follow-up queue, with an owner and escalation path? |
+| Federal return rejected | Can staff find the rejection details, assign a correction, record review, and track the subsequent submission separately? |
+| Return accepted with an alert | Can staff see and review the alert without confusing it with a rejection? |
+| Federal and state submissions have different outcomes | Can the team track each jurisdiction separately and communicate the correct status? |
+| Provider outage or status cannot be confirmed | Can the team preserve evidence and escalate without telling the client the return was accepted? |
+
+Capture the tax year, jurisdiction, submission identifier when available, status, timestamps, assigned owner, next action, and evidence location under firm policy. These tests do not establish filing dates, eligibility, deadlines, or a taxpayer's legal position; use current official instructions and professional judgment for the specific case.
+
 ## 4. Obtain provider evidence for material capabilities
 
 Ask each provider to identify current documentation for the exact product, tier, tax year, and workflow in scope. Preserve URLs, dates, product names, and open questions. At a minimum, evaluate documented coverage, supported filing paths, data-import behavior, reviewer roles, status or acknowledgement handling, access administration, export options, support escalation, commercial terms, and planned change windows.
