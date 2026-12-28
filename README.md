@@ -58,6 +58,7 @@ We do not add tools solely because they are submitted, affiliate programs, gener
 ### Accounting, bookkeeping, and advisory
 
 - [BILL](https://www.bill.com/for-accountants) — Accounts-payable and accounts-receivable automation platform for accounting firms, with an accountant console for managing client entities.
+- [csv-to-qbo-cli](https://github.com/hanzili/csv-to-qbo-cli) — Open-source Python command-line utility for converting bank and Stripe CSV exports into QuickBooks Web Connect (.qbo / OFX 1.02 SGML) files and validating 94-character NACHA ACH files.
 - [Dext](https://dext.com/us) — Bookkeeping-automation platform for collecting, processing, and storing receipts, invoices, and business documents.
 - [Intuit Accountant Suite](https://quickbooks.intuit.com/accountants/intuit-accountant-suite/) — Intuit platform for accounting firms to manage clients, team workflows, and accounting and tax work.
 - [Xero Partner Program](https://www.xero.com/us/partner-programme/) — Partner program for accounting and bookkeeping practices using Xero products with clients.
