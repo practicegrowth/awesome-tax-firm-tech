@@ -30,6 +30,22 @@ Use a firm-approved, nonproduction scenario if possible. Test the actions a clie
 
 Do not use production taxpayer information in a pilot unless the firm has approved the workflow and safeguards for that purpose.
 
+### Practical test: a suspicious document request
+
+The IRS warns that fake new-client and document-request messages may contain malicious links or attachments, and recommends verifying contacts and requests before clicking links or sharing sensitive information. See the [IRS safety tip for tax professionals](https://www.irs.gov/newsroom/safety-tip-for-tax-pros-beware-of-malicious-and-suspicious-requests).
+
+Use fictional identities and harmless test files to rehearse these handoffs with staff and the provider:
+
+| Scenario | Evaluate and record |
+| --- | --- |
+| An unexpected prospect sends a link or attachment | Can staff pause, identify the review owner, and use the firm's approved verification process before opening it? |
+| An apparent existing client requests a new recipient or email address | Can the team independently verify the change using a previously established channel and document who approved it? |
+| A document is sent to the wrong recipient | Can staff quickly identify the item, recipient, access status, and escalation owner? Does the provider document available access-revocation options and their limits? |
+| A recipient reports difficulty accessing a legitimate request | Can staff help without asking for passwords or moving sensitive records into an unapproved channel? |
+| A suspicious link was opened or credentials were entered | Is there a clear internal incident-escalation path, and can the team preserve relevant evidence without forwarding the suspicious content broadly? |
+
+Record the owner, handoff, provider evidence, unresolved gaps, and a decision for each test. A successful exercise does not prove a product is secure or that a firm meets a legal requirement.
+
 ## 3. Ask for plan-specific provider evidence
 
 For each finalist, retain the date, URL, plan name, and contract materials for the features actually under consideration.
