@@ -171,3 +171,9 @@ All notable editorial changes are documented here. Product links and factual des
 ## 2026-08-09
 
 - Added field documentation and an update policy for the machine-readable catalog.
+
+---
+
+## Related reference
+
+Editorial changes here track how tax-firm tooling is described and evaluated. For the shared vocabulary used across these worksheets, see the [PracticeGrowth Tax Terms Glossary](https://github.com/practicegrowth/practicegrowth-tax-glossary) — an open-source glossary of 1,143 tax terms drawn from 18 authoritative sources.
